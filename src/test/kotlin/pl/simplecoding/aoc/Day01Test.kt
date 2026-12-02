@@ -34,7 +34,7 @@ class Day01Test {
     private val expectedPart1 = "186276"
 
     private val examplePart2 = example
-    private val expectedPart2 = ""
+    private val expectedPart2 = "193050"
 
     @Test
     fun `should solve part 1 for example`() {
