@@ -16,7 +16,14 @@ object Day02 : Day(2) {
         COLORS.indexOf(color).also { require(it >= 0) { "Unknown color: '$color'" } }
 
     override fun part2(input: List<String>): Any {
-        TODO()
+        val line = input.first()
+        val colors = line.toSet().sortedByDescending { jump('r', it) }
+
+        val repeats = (line.length - colors.size) * COLORS.length
+        val transitions = colors.zipWithNext(::jump).sum()
+        val start = if ('r' in colors) COLORS.length else 0
+
+        return repeats + transitions + start
     }
 }
 
