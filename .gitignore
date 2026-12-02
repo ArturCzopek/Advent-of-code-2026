@@ -1,0 +1,27 @@
+### Advent of Code – inputs and session must not be published ###
+src/main/resources/inputs/*
+!src/main/resources/inputs/.gitkeep
+.aoc-session
+
+### Gradle ###
+.gradle
+.kotlin
+build/
+!gradle/wrapper/gradle-wrapper.jar
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+### IntelliJ IDEA ###
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+!**/src/main/**/out/
+!**/src/test/**/out/
+
+### VS Code ###
+.vscode/
+
+### Mac OS ###
+.DS_Store
