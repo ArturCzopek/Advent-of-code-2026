@@ -9,9 +9,29 @@ class Day01Test {
     // Paste the example from the puzzle description and its expected answers.
     // Tests are skipped until the expected value is filled in.
     private val example = """
-
+    57
+    57
+    55
+    57
+    76
+    78
+    57
+    45
+    43
+    78
+    43
+    76
+    43
+    78
+    57
+    45
+    57
+    76
+    43
+    43
+    76
     """.trimIndent()
-    private val expectedPart1 = ""
+    private val expectedPart1 = "186276"
 
     private val examplePart2 = example
     private val expectedPart2 = ""
